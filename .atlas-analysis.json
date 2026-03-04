@@ -1,0 +1,111 @@
+{
+  "projectType": "saas",
+  "projectName": "DevPush",
+  "projectDescription": "Open-source, self-hostable deployment platform for Python, Node.js, PHP and more with zero-downtime updates.",
+  "theme": "aspen",
+  "primaryColor": "#0c0c0c",
+  "lightColor": "#848484",
+  "darkColor": "#d7d7d7",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "installation/overview",
+              "installation/requirements",
+              "installation/configuration"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/deployments",
+              "concepts/environments",
+              "concepts/runners",
+              "concepts/monitoring"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/create-github-app",
+              "guides/dns-setup",
+              "guides/custom-domains",
+              "guides/ssl-certificates",
+              "guides/team-management",
+              "guides/environment-variables"
+            ]
+          },
+          {
+            "group": "Scripts & CLI",
+            "pages": [
+              "scripts/overview",
+              "scripts/management",
+              "scripts/backup-restore"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/updates",
+              "advanced/troubleshooting",
+              "advanced/security",
+              "advanced/scaling"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "api/projects",
+              "api/deployments",
+              "api/teams",
+              "api/environments",
+              "api/domains"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Git-based deployments with zero-downtime rollouts",
+    "Multi-language support (Python, Node.js, PHP, Go, etc.)",
+    "Environment management with branch mapping",
+    "Real-time build and runtime logs",
+    "Team collaboration with role-based access",
+    "Custom domains with automatic SSL certificates",
+    "Self-hosted and open source"
+  ],
+  "publicApiSurface": [
+    "POST /api/github/webhook - GitHub webhook handler",
+    "GET /api/projects - List projects",
+    "POST /api/projects - Create project",
+    "GET /api/deployments - List deployments",
+    "POST /api/deployments - Trigger deployment",
+    "GET /api/teams - List teams",
+    "POST /api/teams - Create team"
+  ]
+}
